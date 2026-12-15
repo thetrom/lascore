@@ -32,3 +32,8 @@ One file per decision, in the ADR format. An accepted ADR is never rewritten: a 
 | 0026 | [Core folder layout](0026-folder-layout.md) | accepted |
 | 0027 | [Every change goes through change control](0027-change-control.md) | accepted |
 | 0028 | [Signal records use W3C PROV ideas as plain Markdown](0028-w3c-prov.md) | accepted |
+| 0029 | [Ontology is a core building block](0029-ontology-core.md) | accepted |
+| 0030 | [Memory is a core building block](0030-memory-core.md) | accepted |
+| 0031 | [Chart the core architecture with the wayfinder method](0031-wayfinder-architecture.md) | accepted |
+| 0032 | [How calls are reviewed](0032-call-reviews.md) | accepted |
+| 0033 | [A daily retro runs in the background](0033-daily-retro.md) | accepted |
