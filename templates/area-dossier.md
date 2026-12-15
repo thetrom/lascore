@@ -1,7 +1,7 @@
 ---
 area:             # the proposed area name
 instance:         # instance repo
-core_version:     # core version it follows, for example v0.1.0
+core_version:     # core version it follows, for example v0.2.0
 opened: YYYY-MM-DD
 status: onboarding  # onboarding | handed_off | closed
 owner: Learning at Scale professor  # the new professor once handed off

@@ -2,7 +2,7 @@
 professor:        # name of the professor
 area:             # the one area it owns
 instance:         # instance repo
-core_version:     # core version it follows, for example v0.1.0
+core_version:     # core version it follows, for example v0.2.0
 channel:          # where it runs
 hired: YYYY-MM-DD
 status: proposed  # proposed | active | retired
@@ -16,6 +16,7 @@ Keep this record in the instance repo (for example `professors/name.md`). Propos
 Which trigger was met (decision 0037):
 - [ ] Three signals in this area within 30 days: list them
 - [ ] A Learn now verdict the learner wants to go deep on: name the signal
+- [ ] Founding professor (decision 0039): no signals yet; the Learning at Scale professor writes a seed dossier at the hire
 
 Area dossier: path to `areas/name/dossier.md`.
 

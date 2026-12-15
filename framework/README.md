@@ -34,7 +34,7 @@ The syllabus is a curriculum that keeps updating, loosely modeled on a universit
 
 Professors build their own areas' syllabus.
 
-A topic that signals land in before any professor owns it is an **unowned area**. The Learning at Scale professor onboards it with `sops/area-onboarding.md` and keeps an **area dossier**. A professor is hired when three signals land in the area within 30 days, or the learner gives a Learn now verdict and wants to go deep; the hire takes the dossier as its starting syllabus.
+A topic that signals land in before any professor owns it is an **unowned area**. The Learning at Scale professor onboards it with `sops/area-onboarding.md` and keeps an **area dossier**. A professor is hired when three signals land in the area within 30 days, or the learner gives a Learn now verdict and wants to go deep; the hire takes the dossier as its starting syllabus. A founding professor is hired without this trigger, from a seed dossier (decision 0039).
 
 ## Roles
 

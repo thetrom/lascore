@@ -42,3 +42,4 @@ One file per decision, in the ADR format. An accepted ADR is never rewritten: a 
 | 0036 | [The area dossier is the seed syllabus](0036-area-dossier.md) | accepted |
 | 0037 | [When to hire a professor](0037-hire-trigger.md) | accepted |
 | 0038 | [How an area is handed to a new professor](0038-professor-handoff.md) | accepted |
+| 0039 | [A founding professor is hired without the hire trigger](0039-founding-hire.md) | accepted |

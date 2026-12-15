@@ -2,7 +2,9 @@
 
 All notable changes to the core. Versions follow the rules in `README.md`. Each entry names the decisions (ADRs) behind it.
 
-## Unreleased
+## v0.2.0 (2026-12-15)
+
+Everything needed to hire the first subject professor.
 
 ### Added
 - Decisions 0029-0033: ontology and memory as core building blocks, wayfinder map for the core architecture, call reviews, daily retro.
@@ -10,11 +12,12 @@ All notable changes to the core. Versions follow the rules in `README.md`. Each 
 - `sops/area-onboarding.md` (SOP-003).
 - `templates/area-dossier.md`.
 - Glossary: "unowned area" and "area dossier", in the 0029 format.
+- Decision 0039: a founding professor is hired without the hire trigger.
 
 ### Changed
 - `schemas/call-record.md`: calls are reviewed at 30, 90 and 180 days (0032).
 - `sops/intake.md` (0.2.0): signals with no owning professor go to area onboarding instead of being held (0034, 0037, 0038).
-- `templates/professor-hiring.md`: names the hire trigger met and adds a handoff checklist (0037, 0038).
+- `templates/professor-hiring.md`: names the hire trigger met, adds a handoff checklist and a founding-professor reason (0037, 0038, 0039).
 - `schemas/signal-record.md`: `professor` may be `unowned` during onboarding (0034).
 
 ## v0.1.0 (2026-12-14)
