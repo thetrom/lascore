@@ -28,7 +28,7 @@ The format can change through `sops/change-control.md` (see ADR 0028).
 | `why` | yes | One line: why it came in |
 | `placement.H1/H2/H3` | at placement | One or two lines each; leave empty when the signal doesn't reach a horizon |
 | `area` | at routing | Owning area |
-| `professor` | at routing | Owning professor |
+| `professor` | at routing | Owning professor, or `unowned` while the area is in onboarding (`sops/area-onboarding.md`) |
 | `verdict` | at verdict | One of `schemas/verdicts.md` |
 | `verdict_date` | at verdict | Date of the verdict |
 | `calls` | no | Call record ids |

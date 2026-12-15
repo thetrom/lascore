@@ -10,10 +10,14 @@ status: proposed  # proposed | active | retired
 
 # Professor: Name
 
-Keep this record in the instance repo (for example `professors/name.md`).
+Keep this record in the instance repo (for example `professors/name.md`). Proposed by the Learning at Scale professor or the coordinator; approved by the learner.
 
 ## Why hire
-The signals or gap that made this professor needed.
+Which trigger was met (decision 0037):
+- [ ] Three signals in this area within 30 days: list them
+- [ ] A Learn now verdict the learner wants to go deep on: name the signal
+
+Area dossier: path to `areas/name/dossier.md`.
 
 ## Area and scope
 - **In scope**:
@@ -28,6 +32,7 @@ Other areas it connects to, and what crosses between them.
 ## SOPs it follows
 - `sops/intake.md`
 - `sops/change-control.md`
+- `sops/area-onboarding.md` (as the one handing off, only at the hire)
 
 ## Records it keeps
 - Signal records for its area (`schemas/signal-record.md`)
@@ -35,7 +40,7 @@ Other areas it connects to, and what crosses between them.
 - Its area's living syllabus
 
 ## Syllabus
-How it builds and updates its area's syllabus, and where the syllabus lives.
+Starts from the area dossier. How it builds and updates its area's syllabus from there, and where the syllabus lives.
 
 ## Hand-offs
 - **To the coordinator**: verdicts, calls, and anything that touches other areas.
@@ -44,6 +49,13 @@ How it builds and updates its area's syllabus, and where the syllabus lives.
 
 ## Retrospective cadence
 How often it reviews the method with the Learning at Scale professor.
+
+## Handoff (decision 0038)
+- [ ] Channel set up in the group of channels for the area's main horizon
+- [ ] Area dossier taken as the starting syllabus; dossier set to `handed_off`
+- [ ] Hire recorded as a decision in the instance
+- [ ] Area's signal records moved from `unowned` to this professor, with a log row each
+- [ ] Learning at Scale professor holds nothing on the area
 
 ## Done for this hire
 - [ ] Channel set up and this record committed

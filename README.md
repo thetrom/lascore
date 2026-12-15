@@ -11,7 +11,7 @@ The core holds the method only. It names no learner and no subject.
 | `framework/` | The method: overview, glossary, and decisions (one ADR per decision) |
 | `schemas/` | Record formats: signal record, call record, verdicts |
 | `sops/` | Standard operating procedures every professor follows |
-| `templates/` | Blank forms: SOP, professor hiring, postmortem |
+| `templates/` | Blank forms: SOP, professor hiring, area dossier, postmortem |
 
 Every file goes in its proper folder. A file that fits none is a reason to raise a change (see `sops/change-control.md`).
 
