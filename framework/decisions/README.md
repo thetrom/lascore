@@ -37,3 +37,8 @@ One file per decision, in the ADR format. An accepted ADR is never rewritten: a 
 | 0031 | [Chart the core architecture with the wayfinder method](0031-wayfinder-architecture.md) | accepted |
 | 0032 | [How calls are reviewed](0032-call-reviews.md) | accepted |
 | 0033 | [A daily retro runs in the background](0033-daily-retro.md) | accepted |
+| 0034 | [A topic with no professor is an unowned area](0034-unowned-area.md) | accepted |
+| 0035 | [The Learning at Scale professor runs area onboarding](0035-las-runs-area-onboarding.md) | accepted |
+| 0036 | [The area dossier is the seed syllabus](0036-area-dossier.md) | accepted |
+| 0037 | [When to hire a professor](0037-hire-trigger.md) | accepted |
+| 0038 | [How an area is handed to a new professor](0038-professor-handoff.md) | accepted |

@@ -4,6 +4,9 @@ Terms are listed alphabetically. Add or change a term only through `sops/change-
 
 **Area**: one subject a professor owns, such as memory, frontier models, or mathematics in financial services.
 
+**Area dossier**: the working file for an **unowned area**: key terms, best sources, **placement**, open questions, the **signals** that landed and a first **verdict**. Becomes the hired **professor**'s starting **living syllabus**. Form: `templates/area-dossier.md`.
+_Avoid_: area brief, area notes, seed file.
+
 **Call**: a dated judgment that a signal is important or hype, kept so it can be evaluated later. Format: `schemas/call-record.md`.
 
 **Call record**: the record of one call, its rationale and its reviews.
@@ -43,6 +46,9 @@ Terms are listed alphabetically. Add or change a term only through `sops/change-
 **Signal record**: the record of one signal and everything done with it. Format: `schemas/signal-record.md`.
 
 **SOP**: standard operating procedure. A written, repeatable way to do one job, in the shape of `templates/sop.md`.
+
+**Unowned area**: an **area** that **signals** land in but no **professor** owns yet. Onboarded by the **Learning at Scale professor** until a hire or until it is closed. Steps: `sops/area-onboarding.md`.
+_Avoid_: orphan area, unassigned topic, pending area.
 
 **Verdict**: the preliminary decision after a lesson: Learn now, Watch, Park or Fad. Definitions: `schemas/verdicts.md`.
 
